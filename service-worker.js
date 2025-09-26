@@ -9,7 +9,7 @@ const STATIC_ASSETS = [
     "/assets/foto3.png"
 ];
 
-// Instalación
+
 self.addEventListener("install", event => {
     console.log("📥 [SW] Instalando...");
     event.waitUntil(
@@ -20,7 +20,6 @@ self.addEventListener("install", event => {
     );
 });
 
-// Activación
 self.addEventListener("activate", event => {
     console.log("♻️ [SW] Activando nuevo SW...");
     event.waitUntil(
